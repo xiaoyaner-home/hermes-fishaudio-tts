@@ -13,3 +13,6 @@ build/
 *.ogg
 *.opus
 *.pcm
+
+# Public demo clips generated from made-up text with a Fish Audio public/default voice
+!docs/audio/*.mp3

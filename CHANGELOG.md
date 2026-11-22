@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Docs only, no code change: rewrite the README, add a Chinese README (`README.zh-CN.md`), a banner image in English and Chinese, and two short audio samples generated with a Fish Audio public voice.
+- Docs: the configuration table now matches `provider.py` (aliases, `normalize`, `chunk_length`, `FISH_API_KEY` fallback); the unused `format` key is removed from the example config, because Hermes chooses the output format.
+
 ## 0.2.1 - 2026-08-05
 
 - Verify plugin `0.2.1` against Hermes v0.20.0 / `v2026.8.3` native registration, dispatch, voice-compatible conversion, and real MP3 synthesis contracts.
