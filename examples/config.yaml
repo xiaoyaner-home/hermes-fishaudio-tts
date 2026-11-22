@@ -7,7 +7,6 @@ tts:
   fishaudio:
     model: s2.1-pro-free
     reference_id: your_fish_reference_id
-    format: mp3
     sample_rate: 44100
     mp3_bitrate: 128
     temperature: 0.7
