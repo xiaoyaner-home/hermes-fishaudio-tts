@@ -8,7 +8,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-[![CI](https://github.com/xiaoyaner-home/hermes-fishaudio-tts/actions/workflows/ci.yml/badge.svg)](https://github.com/xiaoyaner-home/hermes-fishaudio-tts/actions/workflows/ci.yml) [![Hermes plugin](https://img.shields.io/badge/Hermes-TTS%20plugin-5b3cc4)](https://github.com/NousResearch/hermes-agent) [![Version](https://img.shields.io/badge/version-0.2.1-blue)](CHANGELOG.md) [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](pyproject.toml) [![Runtime deps](https://img.shields.io/badge/runtime%20deps-none-brightgreen)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
+[![check](https://github.com/xiaoyaner-home/hermes-fishaudio-tts/actions/workflows/check.yml/badge.svg)](https://github.com/xiaoyaner-home/hermes-fishaudio-tts/actions/workflows/check.yml) [![Hermes plugin](https://img.shields.io/badge/Hermes-TTS%20plugin-5b3cc4)](https://github.com/NousResearch/hermes-agent) [![Version](https://img.shields.io/badge/version-0.2.1-blue)](CHANGELOG.md) [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](pyproject.toml) [![Runtime deps](https://img.shields.io/badge/runtime%20deps-none-brightgreen)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
 </div>
 
